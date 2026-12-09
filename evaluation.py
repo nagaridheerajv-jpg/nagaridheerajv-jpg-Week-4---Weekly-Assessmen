@@ -92,9 +92,28 @@ def run_eval(version):
     print(f"Wrong Predictions: {total - correct}")
     print(f"Accuracy: {accuracy:.2f}%")
 
+    print(f"Accuracy: {accuracy:.2f}%")
+
+    return accuracy
+
 
 # Run evaluation
 if __name__ == "__main__":
 
     run_eval("v1")
     run_eval("v2")
+if __name__ == "__main__":
+
+    v1_accuracy = run_eval("v1")
+
+    v2_accuracy = run_eval("v2")
+
+    difference = v2_accuracy - v1_accuracy
+
+    print("\nV1 vs V2 Comparison")
+    print("=" * 40)
+
+    print(f"V1 Accuracy: {v1_accuracy:.2f}%")
+    print(f"V2 Accuracy: {v2_accuracy:.2f}%")
+
+    print(f"Accuracy Difference: {difference:+.2f}%")
