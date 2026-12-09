@@ -1,0 +1,13 @@
+
+{"ticket":"My payment was deducted twice.","category":"Billing"}
+{"ticket":"I want a refund for my cancelled order.","category":"Billing"}
+{"ticket":"I have not received my payment invoice.","category":"Billing"}
+{"ticket":"My credit card payment failed during checkout.","category":"Billing"}
+{"ticket":"The application crashes whenever I open the dashboard.","category":"Technical"}
+{"ticket":"I am getting a 500 internal server error.","category":"Technical"}
+{"ticket":"The website is loading very slowly.","category":"Technical"}
+{"ticket":"I cannot upload files because of an application error.","category":"Technical"}
+{"ticket":"I want to change my registered email address.","category":"Account"}
+{"ticket":"I forgot my password and cannot log in.","category":"Account"}
+{"ticket":"Please deactivate my user account.","category":"Account"}
+{"ticket":"I need to update my profile information.","category":"Account"}
