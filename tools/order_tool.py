@@ -62,6 +62,7 @@ def get_order_status(order_id):
     if order is None:
         return {
             "success": False,
+            "data": None,
             "error": "Order not found"
         }
 

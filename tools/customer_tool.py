@@ -32,6 +32,7 @@ def get_customer(customer_id):
     if customer is None:
         return {
             "success": False,
+            "data": None,
             "error": "Customer not found"
         }
 

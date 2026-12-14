@@ -12,14 +12,3 @@ class TicketInfo(BaseModel):
 
     summary: str
 
-# Valid ticket
-ticket = TicketInfo(
-    customer_name="Rahul",
-    product="iPhone 16",
-    issue_type="Technical",
-    urgency=5,
-    summary="Phone is overheating frequently."
-)
-
-print(ticket.model_dump())    
-
